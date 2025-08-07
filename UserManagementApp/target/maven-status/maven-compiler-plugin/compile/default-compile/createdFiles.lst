@@ -1,0 +1,5 @@
+com\userapp\UserManagementAppApplication.class
+com\userapp\controller\UserController.class
+com\userapp\model\User.class
+com\userapp\service\UserService.class
+com\userapp\repository\UserRepository.class
